@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bus & Train Reservation System</title>
+<link rel="stylesheet" href="style.css" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+</head>
+<body>
+<div class="login-box" id="loginBox">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username" />
+    <input type="password" id="password" placeholder="Enter Password" />
+    <button onclick="login()">Login</button>
+</div>
+
+<div class="main" id="mainScreen" style="display:none;">
+    <header>
+        <h1>Reservation System</h1>
+        <button type="button" class="btn btn-outline-light" onclick="logout()">Logout</button>
+    </header>
+
+    <div class="toggle">
+        <button type="button" class="btn btn-outline-primary" onclick="showBus()">Bus</button>
+        <button type="button" class="btn btn-outline-primary" onclick="showTrain()">Train</button>
+    </div>
+
+    <div id="busScreen" class="screen"></div>
+    <div id="trainScreen" class="screen" style="display:none;"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+.login-box {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    text-align: center;
+}
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+.login-box button {
+    width: 95%;
+    padding: 10px;
+    background: #0077cc;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.main header {
+    background: #0077cc;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.main header button{
+    font-weight: 500;
+    font-size: 17px;
+    padding: 0px 20px;
+}
+.toggle {
+    text-align: center;
+    margin: 20px 0;
+}
+.toggle button {
+    padding: 10px 20px;
+    background: #201e1e;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 5px;
+}
+.screen {
+    width: 90%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+
+    overflow: hidden;
+    margin-top: 20px;
+}
+table th, table td {
+    padding: 14px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 15px;
+}
+table th {
+    background: #fafafa;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+table tr:hover {
+    background: #f7f7f7;
+}
+button, .btn {
+    background: #007bff;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.25s ease;
+    margin-top: 15px;
+}
+
+button:hover, .btn:hover {
+    background: #005ec4;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 91, 212, 0.3);
+}
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 15px;
+}
